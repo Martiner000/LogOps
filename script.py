@@ -67,17 +67,12 @@ print("  Otherwise: 'Dress comfortably!'")
 print()
 
 
-# TODO: Create a variable called 'temperature' and assign it a number (try 80 first)
 temperature = 25
-# TODO: Create a variable called 'is_raining' and assign it True or False
+
 is_raining = False
-# TODO: Create a variable called 'is_snowing' and assign it True or False
+
 is_snowing = True
-# TODO: Write an if statement using 'and' and 'not': if temperature > 75 and not is_raining
-# TODO: Inside the if, print "Wear shorts and a t-shirt!"
-# TODO: Add an else statement
-# TODO: Inside the else, write another if using 'or': if temperature <= 32 or is_snowing
-# TODO: Inside that if, print "Wear a heavy coat and boots!"
+
 if temperature > 75 and not is_raining:
     print("Wear shorts and a t-shirt!")
 else:
